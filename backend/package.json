@@ -19,7 +19,7 @@
     "jsonwebtoken": "^9.0.2",
     "nodemailer": "^10.0.16",
     "pg": "^8.11.3",
-    "ws": "^8.16.0",
+    "ws": "^8.23.0",
     "zod": "^3.22.4"
   },
   "devDependencies": {
